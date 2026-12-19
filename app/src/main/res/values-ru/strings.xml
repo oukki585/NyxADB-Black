@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NyxADB</string>
+    <string name="tile_label">NyxADB</string>
+
+    <string name="sec_status">Статус</string>
+    <string name="sec_usb">Отладка по USB</string>
+    <string name="usb_hint">Статусы обновляются только по кнопке «Проверить». «Запросить» пробует локальное ADB — система может показать окно «Разрешить отладку по USB?» для ключа приложения.</string>
+    <string name="btn_request_auth">Запросить USB-авторизацию</string>
+    <string name="btn_check_usb">Проверить USB</string>
+    <string name="btn_check_auth">Проверить ключ ADB</string>
+    <string name="btn_usb_settings">Открыть тумблер USB-отладки</string>
+    <string name="usb_status_on">Отладка по USB: ВКЛ</string>
+    <string name="usb_status_off">Отладка по USB: ВЫКЛ</string>
+    <string name="usb_status_unknown">Отладка по USB: не проверялось</string>
+    <string name="auth_status_ok">Ключ ADB: разрешён</string>
+    <string name="auth_status_fail">Ключ ADB: нет разрешения</string>
+    <string name="auth_status_unknown">Ключ ADB: не проверялся</string>
+
+    <string name="sec_root">Root ADB</string>
+    <string name="root_hint">Открывает параметры разработчика с прокруткой к «Rooted debugging» (enable_adb_root на Lineage — сразу под USB-отладкой). Включите тумблер вручную. Режим терминала «adb root» также шлёт root: и перезапускает adbd от uid 0.</string>
+    <string name="btn_root_settings">Открыть тумблер Rooted debugging</string>
+
+    <string name="sec_tools">Инструменты</string>
+    <string name="btn_terminal">Открыть терминал</string>
+    <string name="toast_done">Готово</string>
+    <string name="toast_working">Выполняю…</string>
+    <string name="toast_open_dev">Параметры разработчика открыты</string>
+    <string name="toast_auth_ok">Подключено — ключ разрешён</string>
+    <string name="toast_auth_already">Ключ ADB уже получен</string>
+    <string name="on">ВКЛ</string>
+    <string name="off">ВЫКЛ</string>
+    <string name="term_mode_adb">adb shell</string>
+    <string name="term_mode_root">adb root</string>
+    <string name="term_mode_su">su</string>
+    <string name="btn_restart">Перезапуск</string>
+    <string name="msg_connecting">[NyxADB] подключаюсь к adbd… дождитесь сообщения</string>
+    <string name="msg_connected">[NyxADB] подключено</string>
+    <string name="msg_root">[NyxADB] перезапускаю adbd с root… дождитесь сообщения</string>
+    <string name="msg_error">[NyxADB] ошибка: %1$s</string>
+    <string name="msg_session_ended">[NyxADB] сессия завершена</string>
+    <string name="err_connect">Не достучаться до adbd. Включите отладку по USB и разрешите приложение в диалоге.</string>
+
+    <string name="confirm_exit_title">Закрыть терминал?</string>
+    <string name="confirm_exit_message">Любая запущенная команда (например dd) будет прервана — как если выдернуть кабель.</string>
+    <string name="confirm_exit_yes">Закрыть</string>
+    <string name="confirm_exit_no">Отмена</string>
+    <string name="confirm_restart_title">Перезапустить сессию?</string>
+    <string name="confirm_restart_message">Текущая оболочка будет убита. Долгая запись (dd) остановится.</string>
+
+    <string name="fgs_channel">Сессия терминала</string>
+    <string name="fgs_channel_desc">Держит оболочку живой во время прошивки / dd</string>
+    <string name="fgs_title">NyxADB терминал</string>
+    <string name="fgs_text">Оболочка активна — не останавливайте принудительно</string>
+</resources>
